@@ -1,0 +1,16 @@
+write zeros 0000
+write ones  0001
+write alt   0010
+write 5a    0011
+write lfsr  0100
+write t25   0101
+write t50   0110
+write t75   0111
+read  zeros 1000
+read  ones  1001
+read  alt   1010
+read  5a    1011
+read  lfsr  1100
+read  t25   1101
+read  t50   1110
+read  t75   1111
