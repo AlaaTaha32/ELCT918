@@ -1,0 +1,5 @@
+memory,op,bw_Mbps,pdyn_lfsr_mw,e_bit_pJ,e_bit_data_pJ,e_bit_dram_chip_pJ
+bram,write,3200.000,44.514,13.911,3.080,0.000
+bram,read,3200.000,37.997,11.874,1.956,0.000
+ddr,write,133.333,1042.282,7817.114,24.076,493.500
+ddr,read,56.216,1096.972,19513.485,216.767,976.589
