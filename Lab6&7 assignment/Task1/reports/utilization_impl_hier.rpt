@@ -1,0 +1,37 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2023.2 (win64) Build 4029153 Fri Oct 13 20:14:34 MDT 2023
+| Date         : Sat Dec 12 15:10:39 2026
+| Host         : DESKTOP-RN7D3C9 running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -hierarchical_depth 3 -file {F:/GUC/GUC_MSc/AI Accelerators/Labs/Lab 7 - DDR2/Task1/reports/utilization_impl_hier.rpt}
+| Design       : ddr_test_top
+| Device       : xc7a100tcsg324-1
+| Speed File   : -1
+| Design State : Routed
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++------------------+-------------------+------------+------------+---------+------+------+--------+--------+------------+
+|     Instance     |       Module      | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++------------------+-------------------+------------+------------+---------+------+------+--------+--------+------------+
+| ddr_test_top     |             (top) |       3098 |       2835 |     252 |   11 | 3020 |      0 |      0 |          0 |
+|   (ddr_test_top) |             (top) |        225 |        225 |       0 |    0 |  226 |      0 |      0 |          0 |
+|   u_clk          |         clk_wiz_0 |          0 |          0 |       0 |    0 |    0 |      0 |      0 |          0 |
+|     inst         | clk_wiz_0_clk_wiz |          0 |          0 |       0 |    0 |    0 |      0 |      0 |          0 |
+|   u_ram          |           ram2ddr |       2873 |       2610 |     252 |   11 | 2794 |      0 |      0 |          0 |
+|     (u_ram)      |           ram2ddr |         29 |         29 |       0 |    0 |  162 |      0 |      0 |          0 |
+|     Inst_DDR     |               ddr |       2844 |       2581 |     252 |   11 | 2632 |      0 |      0 |          0 |
+|       (Inst_DDR) |               ddr |        164 |          0 |     164 |    0 |    0 |      0 |      0 |          0 |
+|       u_ddr_mig  |           ddr_mig |       2680 |       2581 |      88 |   11 | 2632 |      0 |      0 |          0 |
++------------------+-------------------+------------+------------+---------+------+------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+
