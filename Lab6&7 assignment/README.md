@@ -125,11 +125,6 @@ preloaded with `$readmemh`) with a self-checking testbench. The testbench checks
 
 The Task 1 controller then sweeps a 32-bit BRAM on the board, and we compare its bandwidth with the DDR2.
 
-```powershell
-cd Task2
-# TODO (partner): simulation command, build command, program command
-```
-
 ---
 
 ## Task 3: Power vs data
@@ -201,12 +196,6 @@ on their value.
 - **4.2:** sweep `N_PE` copies of the Lab 5 PE in a `pe_array`, with DSP48 multipliers and with
   multipliers in LUTs, until the design no longer fits or meets timing at 100 MHz.
 
-```powershell
-cd Task4
-vivado -mode batch -source scripts/sweep.tcl
-# TODO (partner): init-file generator command, any other scripts
-```
-
 ---
 
 ## Notes
@@ -219,4 +208,3 @@ vivado -mode batch -source scripts/sweep.tcl
   - `2_ddr_power_top.bit`: Task 3 DDR2
   - `3_bram_test_top.bit`: Task 2
   - `4_bram_power_top.bit`: Task 3 BRAM
-- **Course files.** The instructor's starter files, slides and the assignment PDF are not included.
