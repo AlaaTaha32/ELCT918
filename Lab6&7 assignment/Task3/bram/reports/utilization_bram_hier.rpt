@@ -1,0 +1,31 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2023.2 (win64) Build 4029153 Fri Oct 13 20:14:34 MDT 2023
+| Date         : Fri Dec 11 20:11:47 2026
+| Host         : DESKTOP-RN7D3C9 running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file reports/utilization_bram_hier.rpt
+| Design       : bram_power_top
+| Device       : xc7a100tcsg324-1
+| Speed File   : -1
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++--------------------+--------+------------+------------+---------+------+-----+--------+--------+------------+
+|      Instance      | Module | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | DSP Blocks |
++--------------------+--------+------------+------------+---------+------+-----+--------+--------+------------+
+| bram_power_top     |  (top) |         78 |         78 |       0 |    0 | 192 |     16 |      0 |          0 |
+|   (bram_power_top) |  (top) |         56 |         56 |       0 |    0 | 192 |      0 |      0 |          0 |
+|   u_mem            |   bram |         22 |         22 |       0 |    0 |   0 |     16 |      0 |          0 |
++--------------------+--------+------------+------------+---------+------+-----+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+
