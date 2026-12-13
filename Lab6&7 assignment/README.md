@@ -13,7 +13,7 @@ We then find out what reads and writes cost in **power** for different data, and
 FPGA can be pushed: how much BRAM fits and how many processing elements (PEs) fit on one chip.
 
 | Task | What it does | Folder |
-|---|---|---|---|
+|---|---|---|
 | 1 – DDR2 setup | Write and read back all 128 MiB of DDR2 on the board, count errors, measure bandwidth | [`Task1/`](Task1) |
 | 2 – Block RAM setup | Parameterized, preloaded BRAM; self-checking testbench; board sweep and bandwidth | [`Task2/`](Task2) |
 | 3 – Power vs data | Power of BRAM and DDR2 for read/write × 8 data patterns, energy per bit | [`Task3/`](Task3) |
