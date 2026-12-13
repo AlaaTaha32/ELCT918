@@ -12,12 +12,12 @@ both memories of the Nexys 4 DDR board and measure how they compare:
 We then find out what reads and writes cost in **power** for different data, and how far the
 FPGA can be pushed: how much BRAM fits and how many processing elements (PEs) fit on one chip.
 
-| Task | What it does | Folder | Status |
+| Task | What it does | Folder |
 |---|---|---|---|
-| 1 – DDR2 setup | Write and read back all 128 MiB of DDR2 on the board, count errors, measure bandwidth | [`Task1/`](Task1) | ✅ uploaded |
-| 2 – Block RAM setup | Parameterized, preloaded BRAM; self-checking testbench; board sweep and bandwidth | [`Task2/`](Task2) | ⏳ partner |
-| 3 – Power vs data | Power of BRAM and DDR2 for read/write × 8 data patterns, energy per bit | [`Task3/`](Task3) | ✅ uploaded |
-| 4 – Design space exploration | Largest BRAM that fits; largest PE array (with and without DSPs) | [`Task4/`](Task4) | ⏳ partner |
+| 1 – DDR2 setup | Write and read back all 128 MiB of DDR2 on the board, count errors, measure bandwidth | [`Task1/`](Task1) |
+| 2 – Block RAM setup | Parameterized, preloaded BRAM; self-checking testbench; board sweep and bandwidth | [`Task2/`](Task2) |
+| 3 – Power vs data | Power of BRAM and DDR2 for read/write × 8 data patterns, energy per bit | [`Task3/`](Task3) |
+| 4 – Design space exploration | Largest BRAM that fits; largest PE array (with and without DSPs) | [`Task4/`](Task4) |
 
 ---
 
@@ -26,7 +26,6 @@ FPGA can be pushed: how much BRAM fits and how many processing elements (PEs) fi
 ```
 Lab7 assignment/
 ├── README.md
-├── .gitignore
 ├── Bitstreams/                 ready-to-program .bit files (written by the build scripts)
 ├── Task1/                      DDR2 bring-up
 │   ├── rtl/                    ddr_test_top.v (controller + LEDs + 7-seg), ram2ddr_fixed.vhd (wrapper)
@@ -34,7 +33,7 @@ Lab7 assignment/
 │   ├── constraints/            nexys4ddr_ddr_test.xdc
 │   ├── scripts/                build.tcl (synth → bitstream), program.tcl (download to the board)
 │   └── reports/                utilization (whole design and MIG alone), timing, clocks, DRC
-├── Task2/                      Block RAM (uploaded by partner)
+├── Task2/                      Block RAM
 ├── Task3/                      Power vs data
 │   ├── bram/                   BRAM test design, SAIF flow, 16 power reports
 │   │   ├── rtl/ sim/ constraints/ scripts/
@@ -43,15 +42,10 @@ Lab7 assignment/
 │   ├── ddr/                    DDR2 test design, set_switching_activity flow, 16 power reports
 │   │   ├── rtl/ ip/ constraints/ scripts/
 │   │   └── reports/            power_ddr_<op>_<pattern>.rpt, activity_derivation.md, results CSV
-│   ├── micron/                 bonus: DDR2 chip power with Micron TN-47-04
 │   ├── scripts/analyze.py      merges both sweeps, energy per bit, plots
 │   └── results/                power_all_mw.csv, energy_per_bit.csv, plots
-└── Task4/                      Design space exploration (uploaded by partner)
+└── Task4/                      Design space exploration
 ```
-
-Every task folder uses the same sub-folders: `rtl/`, `sim/`, `ip/`, `constraints/`, `scripts/`,
-`reports/`. Generated files (`build/`, `.Xil/`, `*.gen/`, logs, checkpoints) are kept out of git by
-[`.gitignore`](.gitignore). They are recreated by the scripts.
 
 ---
 
